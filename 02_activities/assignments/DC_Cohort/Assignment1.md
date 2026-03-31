@@ -16,7 +16,7 @@
 Checklist:
 - [ ] Create a branch called `assignment-one`.
 - [ ] Ensure that the repository is public.
-- [ ] Review [the PR description guidelines](https://github.com/UofT-DSI/onboarding/blob/main/onboarding_documents/submissions.md#guidelines-for-pull-request-descriptions) and adhere to them.
+- [ ] Review [t_cohe PR description guidelines](https://github.com/UofT-DSI/onboarding/blob/main/onboarding_documents/submissions.md#guidelines-for-pull-request-descriptions) and adhere to them.
 - [ ] Verify that the link is accessible in a private browser window.
 
 If you encounter any difficulties or have questions, please don't hesitate to reach out to our team via our Slack. Our Technical Facilitators and Learning Support staff are here to help you navigate any challenges.
@@ -207,6 +207,8 @@ Link if you encounter a paywall: https://archive.is/srKHV or https://web.archive
 
 Consider, for example, concepts of fariness, inequality, social structures, marginalization, intersection of technology and society, etc.
 
+I come across these issues every single day as my PhD research engages directly with the issue of biometric identification systems in immigration processes. Specifically, my project examines how DNA testing is used in Canadian immigration processes to verify biological relationships for family reunificaiton applications. While this can be a useful tool for families where documentation of relationships is missing (often seen in conflict or environmental disaster), the use of DNA testing enforces and reproduces a biological notion of family that is not reflective of the social organization of families. Furthermore, requests for DNA testing disproportionately target racialized and lowclass migrants from the Global South, functioning as a tool of exclusion and surveillance. 
+In this work, I often encounter work that interrogates the use of biometric databases (i.e. fingerprint, iris scans, facial recognition databases) in immigration systems, asking how these systems are used to surveil and exclude migrants. For example, in the context of the EU, the EURODAC database is used to enforce the Dublin regulation which stipulates that a person must claim asylum in the first country in which they arrive. This means that many people seeking to reunite with their families are denied that right. Thousands of people's lives have been uprooted as they are deported from one EU country to another. Using fingerprint matches from the EURODAC databases, Frontex, the EU border enforcement agency, has arrested people while they are in hospital receiving urgent medical care, has uprooted and separated families, and has subjected asylum seekers to horrific acts of violence. Embedded in the logic of the EURODAC database is the idea that some people deserve to move freely, and others do not. 
 
 ```
 Your thoughts...
