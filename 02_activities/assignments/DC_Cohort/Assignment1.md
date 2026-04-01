@@ -41,7 +41,7 @@ If this is your first time in DB Browser for SQLite, the following instructions 
 	- ![db_browser_for_sqlite_choose_db.png](./images/01_db_browser_for_sqlite_choose_db.png)
 
 #### 2) Configure your windows
-By default, DB Browser for SQLite has three windows, with four tabs in the main window and three tabs in the bottom right window
+By default, DB Browser for SQLite has three windows, with four tabs in the main window and three tabs in the bottom right windolsw
 - Window 1: Main Window (Centre)
 	- Stay in the Database Structure tab for now
 - Window 2: Edit Database Cell (Top Right)
@@ -213,3 +213,6 @@ In this work, I often encounter work that interrogates the use of biometric data
 ```
 Your thoughts...
 ```
+ I come across these issues every single day as my PhD research engages directly with the issue of biometric identification systems in immigration processes. Specifically, my project examines how DNA testing is used in Canadian immigration processes to verify biological relationships for family reunificaiton applications. While this can be a useful tool for families where documentation of relationships is missing (often seen in conflict or environmental disaster), the use of DNA testing enforces and reproduces a biological notion of family that is not reflective of the social organization of families. Furthermore, requests for DNA testing disproportionately target racialized and lowclass migrants from the Global South, functioning as a tool of exclusion and surveillance. In this work, I often encounter work that interrogates the use of biometric databases (i.e. fingerprint, iris scans, facial recognition databases) in immigration systems, asking how these systems are used to surveil and exclude migrants. For example, in the context of the EU, the EURODAC database is used to enforce the Dublin regulation which stipulates that a person must claim asylum in the first country in which they arrive. This means that many people seeking to reunite with their families are denied that right. Thousands of people's lives have been uprooted as they are deported from one EU country to another. Using fingerprint matches from the EURODAC databases, Frontex, the EU border enforcement agency, has arrested people while they are in hospital receiving urgent medical care, has uprooted and separated families, and has subjected asylum seekers to horrific acts of violence. Embedded in the logic of the EURODAC database is the idea that some people deserve to move freely, and others do not.
+
+
