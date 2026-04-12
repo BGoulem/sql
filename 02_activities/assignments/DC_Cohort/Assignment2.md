@@ -192,4 +192,17 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 ```
 Your thoughts...
-```
+
+This substack article raises an important point about the centrality of human labour in the production of data sets. This article brought to mind two distinct, but intertwined issues: the role of LLM and AI in de-skilling labour, and the reliance on deskilled labour to produce these systems. 
+
+The first issue, the de-skilling of labour, is explored in some detail in the book "The Eye of the Master: A social history of Artificial Intelligence" by Matteo Pasquinelli who argues that technological advances are driven by the need of capitalists to reduce labour costs. In this article by Boykis, the example of image sets brings to mind the roles of art directors, designers, etc. whose roles have been transformed dramatically by the availability of these organized and highly accessible data sets. 
+
+Simultaneously, these systems are reliant on undervalued and de-skilled labour to make a usable and palatable system for consumers. One example I have used when working with students is OpenAI's reliance on Kenyan workers to 'clean up' ChatGPT's chatbot and remove sexually explicit and violent material. This has had an enormous toll on worker's health as they are exposed, on a daily basis, to the most vile material on the internet. These workers are hired specifically because the company can pay them very little, and they are reliant on this income to survive. 
+
+While data models are a valuable tool with the ability to improve processes and help workers, the ways in which these tools are deployed currently systematically disadvantages working people, and specifically workers in the global south, in order to produce as much profit as possible for these large tech companies. 
+
+Sources: 
+
+Pasquinelli, M. 2023. The Eye of the Master: A social history of artificial intelligence. Verso Books: London, UK.
+
+Hao, K. & Seetharaman, D. 2023. "Cleaning Up ChatGPT Takes Heavy Toll on Human Workers" The Wall Street Journal, July 24, 2023. 
