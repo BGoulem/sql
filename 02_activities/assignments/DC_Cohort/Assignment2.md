@@ -55,9 +55,32 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
-```
-Your answer...
-```
+ANSWER: 
+
+
+Overwriting the address: TYPE 1
+Type 1 overwrites the address provided by the customer, below is an architecture for the CUSTOMER_ADDRESS table that would overwrite the address. This table would have one singular entry per customer. 
+
+CustomerID (PK/FK)
+AddressLine
+City
+PostalCode
+Country
+LastUpdatedDateID
+
+Retaining the address: TYPE 2:
+
+Type 2 retain previous versions of addresses, below is an outline for what the CUSTOMER_ADDRESS table would look if the book store wanted to retain addresses. This table could have multiple entries per customer. 
+
+CustomerAddressID (PK)
+CustomerID (FK)
+AddressLine
+City
+PostalCode
+Country
+StartDate
+EndDate
+IsCurrent (Y/N)
 
 ***
 
